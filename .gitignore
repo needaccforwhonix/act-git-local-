@@ -1,4 +1,7 @@
 
+# Sample actions install nothing. Do not commit a node_modules tree.
+pkg/runner/testdata/**/node_modules/
+
 # act binary
 # Binaries for programs and plugins
 coverage.txt
